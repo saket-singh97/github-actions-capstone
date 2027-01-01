@@ -10,7 +10,7 @@ COMMIT = os.environ.get("COMMIT", "local")
 
 @app.get("/")
 def home():
-    return jsonify(message="Hello from my capstone pipeline", commit=COMMIT)
+    return jsonify(message="Hello from my capstone pipeline, v2", commit=COMMIT)
 
 
 @app.get("/health")
