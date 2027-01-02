@@ -18,6 +18,9 @@ on:
         description: first 7 characters of the commit id
         value: ${{ jobs.build-test.outputs.short_sha }}
 
+permissions:
+  contents: read
+
 jobs:
   build-test:
     runs-on: ubuntu-latest
